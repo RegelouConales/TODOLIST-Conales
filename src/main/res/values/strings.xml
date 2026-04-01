@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application55</string>
+    <string name="hint_new_task">Enter new list</string>
+    <string name="add_task">Add</string>
+    <string name="edit_task">Edit</string>
+    <string name="delete_task">Delete</string>
+</resources>
